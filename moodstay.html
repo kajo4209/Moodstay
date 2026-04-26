@@ -1,0 +1,1463 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Moodstay - احجز شاليه أحلامك في قرية غزالة الوادي، الساحل الشمالي. أفضل شاليهات الساحل بأسعار مميزة وحجز سهل وسريع." />
+  <meta name="keywords" content="شاليهات ساحل شمالي, غزالة الوادي, حجز شاليه, Moodstay, شاليهات الساحل الشمالي" />
+  <title>Moodstay | شاليهات قرية غزالة الوادي - الساحل الشمالي</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Iconify -->
+  <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+
+  <!-- QR Code Library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            sky: { DEFAULT: '#4FC3F7', dark: '#0288D1', light: '#B3E5FC' },
+            sand: { DEFAULT: '#E8D8C3', dark: '#C4A882', light: '#F5EDE3' },
+            ocean: '#0D47A1',
+            coral: '#FF6B6B',
+            gold: '#F4C430',
+          },
+          fontFamily: {
+            arabic: ['Tajawal', 'sans-serif'],
+            display: ['Playfair Display', 'serif'],
+            body: ['Inter', 'sans-serif'],
+          },
+          animation: {
+            'float': 'float 6s ease-in-out infinite',
+            'shimmer': 'shimmer 2.5s linear infinite',
+            'fade-up': 'fadeUp 0.8s ease forwards',
+            'slide-in': 'slideIn 0.6s ease forwards',
+            'pulse-slow': 'pulse 4s ease-in-out infinite',
+          },
+          keyframes: {
+            float: { '0%,100%': { transform: 'translateY(0px)' }, '50%': { transform: 'translateY(-20px)' } },
+            shimmer: { '0%': { backgroundPosition: '-200% 0' }, '100%': { backgroundPosition: '200% 0' } },
+            fadeUp: { '0%': { opacity: 0, transform: 'translateY(40px)' }, '100%': { opacity: 1, transform: 'translateY(0)' } },
+            slideIn: { '0%': { opacity: 0, transform: 'translateX(30px)' }, '100%': { opacity: 1, transform: 'translateX(0)' } },
+          },
+          backdropBlur: { xs: '2px' },
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --sky: #4FC3F7;
+      --sky-dark: #0288D1;
+      --sky-light: #E1F5FE;
+      --sand: #E8D8C3;
+      --sand-dark: #C4A882;
+      --sand-light: #F9F3EC;
+      --gold: #F4C430;
+      --coral: #FF7043;
+      --white: #FFFFFF;
+      --dark-bg: #0A0F1E;
+      --dark-card: #111827;
+      --dark-border: #1F2937;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Tajawal', sans-serif;
+      background: var(--white);
+      color: #1A1A2E;
+      overflow-x: hidden;
+      transition: background 0.4s, color 0.4s;
+    }
+
+    .dark body { background: var(--dark-bg); color: #E5E7EB; }
+
+    /* Glassmorphism */
+    .glass {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255,255,255,0.25);
+    }
+    .dark .glass {
+      background: rgba(17, 24, 39, 0.55);
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .glass-card {
+      background: rgba(255,255,255,0.92);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(79, 195, 247, 0.2);
+      box-shadow: 0 8px 32px rgba(79,195,247,0.12);
+      transition: all 0.4s cubic-bezier(0.25,0.8,0.25,1);
+    }
+    .dark .glass-card {
+      background: rgba(17, 24, 39, 0.9);
+      border: 1px solid rgba(79,195,247,0.15);
+    }
+    .glass-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 60px rgba(79,195,247,0.25);
+    }
+
+    /* Hero gradient */
+    .hero-overlay {
+      background: linear-gradient(135deg,
+        rgba(13,71,161,0.75) 0%,
+        rgba(2,136,209,0.55) 40%,
+        rgba(0,0,0,0.3) 100%);
+    }
+
+    /* Gradient text */
+    .gradient-text {
+      background: linear-gradient(135deg, #4FC3F7, #0288D1, #81D4FA);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .gradient-text-gold {
+      background: linear-gradient(135deg, #F4C430, #FFD54F, #FF8F00);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* Shimmer button */
+    .btn-primary {
+      background: linear-gradient(135deg, #4FC3F7, #0288D1);
+      color: white;
+      font-weight: 700;
+      padding: 0.85rem 2.2rem;
+      border-radius: 50px;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 20px rgba(79,195,247,0.45);
+      border: none;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      white-space: nowrap;
+    }
+    .btn-primary::before {
+      content: '';
+      position: absolute;
+      top: 0; left: -100%;
+      width: 100%; height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+      transition: 0.5s;
+    }
+    .btn-primary:hover::before { left: 100%; }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(79,195,247,0.6);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: white;
+      font-weight: 700;
+      padding: 0.85rem 2.2rem;
+      border-radius: 50px;
+      border: 2px solid rgba(255,255,255,0.8);
+      cursor: pointer;
+      transition: all 0.3s ease;
+      white-space: nowrap;
+    }
+    .btn-outline:hover {
+      background: rgba(255,255,255,0.2);
+      border-color: white;
+      transform: translateY(-2px);
+    }
+    .btn-outline-sky {
+      background: transparent;
+      color: #0288D1;
+      font-weight: 700;
+      padding: 0.85rem 2.2rem;
+      border-radius: 50px;
+      border: 2px solid #4FC3F7;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    .btn-outline-sky:hover {
+      background: linear-gradient(135deg, #4FC3F7, #0288D1);
+      color: white;
+      border-color: transparent;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(79,195,247,0.4);
+    }
+
+    /* Chalet card */
+    .chalet-card {
+      border-radius: 20px;
+      overflow: hidden;
+      background: white;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+      transition: all 0.4s cubic-bezier(0.25,0.8,0.25,1);
+      position: relative;
+    }
+    .dark .chalet-card {
+      background: var(--dark-card);
+      box-shadow: 0 4px 24px rgba(0,0,0,0.4);
+    }
+    .chalet-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 24px 60px rgba(79,195,247,0.22);
+    }
+    .chalet-card .img-wrapper {
+      position: relative;
+      overflow: hidden;
+      height: 220px;
+    }
+    .chalet-card .img-wrapper img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+    .chalet-card:hover .img-wrapper img { transform: scale(1.08); }
+
+    /* Stars */
+    .stars { color: #F4C430; letter-spacing: 2px; }
+
+    /* Feature icon circle */
+    .feature-icon {
+      width: 72px; height: 72px;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      background: linear-gradient(135deg, var(--sky-light), rgba(79,195,247,0.25));
+      transition: all 0.4s ease;
+      margin: 0 auto 1rem;
+    }
+    .dark .feature-icon {
+      background: linear-gradient(135deg, rgba(79,195,247,0.2), rgba(2,136,209,0.15));
+    }
+
+    /* Step number */
+    .step-num {
+      width: 56px; height: 56px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #4FC3F7, #0288D1);
+      color: white;
+      font-size: 1.5rem;
+      font-weight: 900;
+      display: flex; align-items: center; justify-content: center;
+      margin: 0 auto 1rem;
+      box-shadow: 0 8px 20px rgba(79,195,247,0.4);
+    }
+
+    /* Testimonial card */
+    .testimonial-card {
+      background: linear-gradient(145deg, #FAFBFF, #EEF7FF);
+      border-radius: 24px;
+      padding: 2rem;
+      border: 1px solid rgba(79,195,247,0.15);
+      transition: all 0.4s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .dark .testimonial-card {
+      background: linear-gradient(145deg, #111827, #0F1B2D);
+      border: 1px solid rgba(79,195,247,0.12);
+    }
+    .testimonial-card::before {
+      content: '"';
+      position: absolute;
+      top: -20px; right: 20px;
+      font-size: 120px;
+      font-family: 'Playfair Display', serif;
+      color: rgba(79,195,247,0.12);
+      line-height: 1;
+    }
+    .testimonial-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 50px rgba(79,195,247,0.15);
+    }
+
+    /* Pricing card */
+    .pricing-card {
+      border-radius: 20px;
+      padding: 1.75rem;
+      text-align: center;
+      transition: all 0.4s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .pricing-card:hover {
+      transform: translateY(-6px);
+    }
+
+    /* Section wave */
+    .wave-top {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; overflow: hidden;
+      line-height: 0;
+    }
+    .wave-bottom {
+      position: absolute;
+      bottom: 0; left: 0;
+      width: 100%; overflow: hidden;
+      line-height: 0;
+      transform: rotate(180deg);
+    }
+
+    /* Navbar */
+    #navbar {
+      transition: all 0.4s ease;
+    }
+    #navbar.scrolled {
+      background: rgba(255,255,255,0.97) !important;
+      backdrop-filter: blur(20px);
+      box-shadow: 0 4px 30px rgba(0,0,0,0.08);
+    }
+    .dark #navbar.scrolled {
+      background: rgba(10,15,30,0.97) !important;
+    }
+
+    /* Mobile menu */
+    #mobileMenu {
+      transition: all 0.4s cubic-bezier(0.25,0.8,0.25,1);
+      max-height: 0;
+      overflow: hidden;
+    }
+    #mobileMenu.open { max-height: 500px; }
+
+    /* Scroll reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .reveal-left {
+      opacity: 0;
+      transform: translateX(-40px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    .reveal-left.visible { opacity: 1; transform: translateX(0); }
+    .reveal-right {
+      opacity: 0;
+      transform: translateX(40px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    .reveal-right.visible { opacity: 1; transform: translateX(0); }
+
+    /* Badge */
+    .badge-sea {
+      background: linear-gradient(135deg, #0288D1, #4FC3F7);
+      color: white;
+      font-size: 0.7rem;
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-weight: 700;
+    }
+    .badge-featured {
+      background: linear-gradient(135deg, #F4C430, #FF8F00);
+      color: white;
+      font-size: 0.7rem;
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-weight: 700;
+    }
+
+    /* Trust badge */
+    .trust-badge {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(255,255,255,0.18);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 50px;
+      padding: 0.5rem 1.1rem;
+      color: white;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    /* Section title */
+    .section-tag {
+      display: inline-block;
+      background: linear-gradient(135deg, rgba(79,195,247,0.15), rgba(2,136,209,0.1));
+      border: 1px solid rgba(79,195,247,0.3);
+      color: #0288D1;
+      border-radius: 50px;
+      padding: 0.3rem 1.2rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+    }
+    .dark .section-tag { color: #4FC3F7; }
+
+    /* WhatsApp floating */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 24px;
+      left: 24px;
+      z-index: 999;
+      width: 58px; height: 58px;
+      background: linear-gradient(135deg, #25D366, #128C7E);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 8px 25px rgba(37,211,102,0.5);
+      cursor: pointer;
+      transition: all 0.3s ease;
+      animation: float 3s ease-in-out infinite;
+    }
+    .whatsapp-float:hover {
+      transform: scale(1.15);
+      box-shadow: 0 12px 35px rgba(37,211,102,0.7);
+    }
+
+    /* Parallax hero text */
+    .hero-content { animation: fadeUp 1.2s ease forwards; }
+
+    /* Gradient sections */
+    .sky-section {
+      background: linear-gradient(180deg, #E1F5FE 0%, #FFFFFF 100%);
+    }
+    .dark .sky-section {
+      background: linear-gradient(180deg, #0A1628 0%, #0A0F1E 100%);
+    }
+    .sand-section {
+      background: linear-gradient(180deg, #FFF9F3 0%, #F5EDE3 100%);
+    }
+    .dark .sand-section {
+      background: linear-gradient(180deg, #0F1620 0%, #0A0F1E 100%);
+    }
+
+    /* Dark mode */
+    .dark { background: var(--dark-bg); color: #E5E7EB; }
+
+    /* Heart button */
+    .heart-btn {
+      background: white;
+      border-radius: 50%;
+      width: 36px; height: 36px;
+      display: flex; align-items: center; justify-content: center;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+    }
+    .heart-btn:hover { transform: scale(1.2); }
+    .heart-btn.active { background: #FF6B6B; color: white; }
+
+    /* Language toggle */
+    .lang-toggle {
+      background: rgba(79,195,247,0.12);
+      border: 1px solid rgba(79,195,247,0.3);
+      border-radius: 50px;
+      display: flex;
+      overflow: hidden;
+    }
+    .lang-btn {
+      padding: 0.3rem 0.9rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.3s;
+      border-radius: 50px;
+    }
+    .lang-btn.active {
+      background: linear-gradient(135deg, #4FC3F7, #0288D1);
+      color: white;
+    }
+
+    /* Dark mode toggle */
+    .dark-toggle {
+      width: 52px; height: 28px;
+      background: #CBD5E0;
+      border-radius: 50px;
+      position: relative;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .dark .dark-toggle { background: #4FC3F7; }
+    .dark-toggle::after {
+      content: '';
+      position: absolute;
+      top: 3px; right: 3px;
+      width: 22px; height: 22px;
+      background: white;
+      border-radius: 50%;
+      transition: all 0.3s;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+    .dark .dark-toggle::after { right: 27px; }
+
+    /* QR section */
+    #qrcode canvas, #qrcode img { border-radius: 12px; }
+
+    /* LTR support */
+    html[dir="ltr"] { font-family: 'Inter', sans-serif; }
+
+    /* Separator wave */
+    .sep {
+      width: 80px; height: 4px;
+      background: linear-gradient(135deg, #4FC3F7, #0288D1);
+      border-radius: 4px;
+      margin: 0 auto 1.5rem;
+    }
+
+    /* Hover effects */
+    a, button { outline: none; }
+
+    /* Responsive helpers */
+    @media (max-width: 768px) {
+      .hero-title { font-size: 2rem !important; }
+    }
+
+    /* Smooth color transitions */
+    * { transition-property: background-color, border-color, color; transition-duration: 0.3s; }
+
+    /* Override for animations */
+    .glass-card, .chalet-card, .testimonial-card, .pricing-card {
+      transition: transform 0.4s cubic-bezier(0.25,0.8,0.25,1),
+                  box-shadow 0.4s ease,
+                  background-color 0.3s,
+                  border-color 0.3s;
+    }
+  </style>
+</head>
+
+<body class="font-arabic">
+
+  <!-- ═══════════════════════════════════ NAVBAR ═══════════════════════════════════ -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 py-3 px-4 md:px-8 transition-all duration-500" style="background:transparent">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+
+      <!-- Logo -->
+      <a href="#" class="flex items-center gap-2 group">
+        <div class="w-10 h-10 rounded-xl flex items-center justify-center" style="background:linear-gradient(135deg,#4FC3F7,#0288D1)">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <!-- Palm tree + wave icon -->
+            <path d="M12 2C10 4 8 6 9 9H15C16 6 14 4 12 2Z" fill="white" opacity="0.9"/>
+            <path d="M12 9L11 19H13L12 9Z" fill="white"/>
+            <path d="M9 9C7 7 4 8 3 10C5 10 7 9 9 9Z" fill="white" opacity="0.8"/>
+            <path d="M15 9C17 7 20 8 21 10C19 10 17 9 15 9Z" fill="white" opacity="0.8"/>
+            <path d="M3 21C5 19 7 20 9 21C11 19 13 20 15 21C17 19 19 20 21 21" stroke="white" stroke-width="2" stroke-linecap="round" fill="none"/>
+          </svg>
+        </div>
+        <span class="text-2xl font-black tracking-tight text-white drop-shadow-md" style="text-shadow:0 2px 10px rgba(0,0,0,0.2)">
+          <span class="font-display italic">Mood</span>stay
+        </span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <div class="hidden md:flex items-center gap-6">
+        <a href="#features" class="nav-link text-white font-semibold text-sm hover:text-sky transition-colors" data-ar="لماذا Moodstay" data-en="Why Moodstay">لماذا Moodstay</a>
+        <a href="#chalets" class="nav-link text-white font-semibold text-sm hover:text-sky transition-colors" data-ar="الشاليهات" data-en="Chalets">الشاليهات</a>
+        <a href="#pricing" class="nav-link text-white font-semibold text-sm hover:text-sky transition-colors" data-ar="الأسعار" data-en="Pricing">الأسعار</a>
+        <a href="#location" class="nav-link text-white font-semibold text-sm hover:text-sky transition-colors" data-ar="الموقع" data-en="Location">الموقع</a>
+      </div>
+
+      <!-- Controls -->
+      <div class="flex items-center gap-3">
+        <!-- Language Toggle -->
+        <div class="lang-toggle hidden sm:flex">
+          <button class="lang-btn active" id="arBtn" onclick="setLang('ar')">عربي</button>
+          <button class="lang-btn" id="enBtn" onclick="setLang('en')">EN</button>
+        </div>
+
+        <!-- Dark Mode -->
+        <div class="dark-toggle" onclick="toggleDark()" title="Dark Mode"></div>
+
+        <!-- CTA -->
+        <button class="btn-primary text-sm hidden sm:block" onclick="scrollToSection('contact')" id="navCta" data-ar="احجز الآن" data-en="Book Now">احجز الآن</button>
+
+        <!-- Hamburger -->
+        <button class="md:hidden text-white p-1" onclick="toggleMenu()" id="hamburgerBtn">
+          <svg id="menuIcon" width="26" height="26" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M3 12h18M3 6h18M3 18h18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="md:hidden dark:bg-gray-900 bg-white shadow-2xl rounded-2xl mt-2 mx-0 overflow-hidden">
+      <div class="px-6 py-4 flex flex-col gap-4">
+        <a href="#features" class="mobile-link font-bold text-gray-800 dark:text-gray-200 hover:text-sky-500 border-b border-gray-100 dark:border-gray-700 pb-3" onclick="toggleMenu()" data-ar="لماذا Moodstay" data-en="Why Moodstay">لماذا Moodstay</a>
+        <a href="#chalets" class="mobile-link font-bold text-gray-800 dark:text-gray-200 hover:text-sky-500 border-b border-gray-100 dark:border-gray-700 pb-3" onclick="toggleMenu()" data-ar="الشاليهات" data-en="Chalets">الشاليهات</a>
+        <a href="#pricing" class="mobile-link font-bold text-gray-800 dark:text-gray-200 hover:text-sky-500 border-b border-gray-100 dark:border-gray-700 pb-3" onclick="toggleMenu()" data-ar="الأسعار" data-en="Pricing">الأسعار</a>
+        <a href="#location" class="mobile-link font-bold text-gray-800 dark:text-gray-200 hover:text-sky-500 pb-2" onclick="toggleMenu()" data-ar="الموقع" data-en="Location">الموقع</a>
+        <div class="flex gap-2 pt-1">
+          <button class="btn-primary flex-1 text-sm" onclick="scrollToSection('contact');toggleMenu()" id="mobileCtaBtn" data-ar="احجز الآن" data-en="Book Now">احجز الآن</button>
+          <a href="https://wa.me/201201543050" target="_blank" class="flex-1 flex items-center justify-center gap-2 text-sm font-bold rounded-full py-3" style="background:linear-gradient(135deg,#25D366,#128C7E);color:white">
+            <iconify-icon icon="mdi:whatsapp" width="18"></iconify-icon>
+            <span id="mobileWa" data-ar="واتساب" data-en="WhatsApp">واتساب</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════ HERO ═══════════════════════════════════ -->
+  <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden" style="min-height:100svh">
+
+    <!-- Background Image -->
+    <div class="absolute inset-0">
+      <img
+        src="https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?q=80&w=2070"
+        alt="North Coast Egypt Chalet"
+        class="w-full h-full object-cover"
+        style="filter:brightness(0.85)"
+      />
+      <!-- Gradient overlay -->
+      <div class="absolute inset-0 hero-overlay"></div>
+
+      <!-- Animated particles -->
+      <div class="absolute inset-0 overflow-hidden pointer-events-none">
+        <div class="particle absolute w-2 h-2 rounded-full bg-sky-200 opacity-30" style="top:20%;left:10%;animation:float 5s ease-in-out infinite;animation-delay:0s"></div>
+        <div class="particle absolute w-3 h-3 rounded-full bg-white opacity-20" style="top:60%;left:80%;animation:float 7s ease-in-out infinite;animation-delay:1s"></div>
+        <div class="particle absolute w-1.5 h-1.5 rounded-full bg-sky-300 opacity-25" style="top:40%;left:20%;animation:float 6s ease-in-out infinite;animation-delay:2s"></div>
+        <div class="particle absolute w-2.5 h-2.5 rounded-full bg-yellow-200 opacity-20" style="top:75%;left:40%;animation:float 8s ease-in-out infinite;animation-delay:0.5s"></div>
+      </div>
+    </div>
+
+    <!-- Hero Content -->
+    <div class="relative z-10 text-center max-w-5xl mx-auto px-6 py-24">
+
+      <!-- Tag line -->
+      <div class="hero-content inline-flex items-center gap-2 mb-6 glass rounded-full px-5 py-2.5" style="animation-delay:0.1s">
+        <iconify-icon icon="mdi:map-marker" class="text-sky-300" width="16"></iconify-icon>
+        <span class="text-sky-100 font-semibold text-sm" id="heroTag" data-ar="قرية غزالة الوادي — الكيلو 142 الساحل الشمالي" data-en="Ghazala Valley Village — Kilo 142 North Coast">قرية غزالة الوادي — الكيلو 142 الساحل الشمالي</span>
+      </div>
+
+      <!-- Main headline -->
+      <h1 class="hero-content hero-title font-black text-white mb-4 leading-tight" style="font-size:clamp(2rem,6vw,4rem);text-shadow:0 4px 30px rgba(0,0,0,0.3);animation-delay:0.2s">
+        <span id="heroH1" data-ar='احجز <span class="text-sky-300">شاليه أحلامك</span><br/>في الساحل الشمالي' data-en='Book Your Dream<br/><span class="text-sky-300">Luxury Chalet</span><br/>on the North Coast'>احجز <span class="text-sky-300">شاليه أحلامك</span><br/>في الساحل الشمالي</h1>
+
+      <!-- Sub headline -->
+      <p class="hero-content text-sky-100 text-lg md:text-xl max-w-2xl mx-auto mb-8 leading-relaxed" style="animation-delay:0.35s;text-shadow:0 2px 15px rgba(0,0,0,0.25)">
+        <span id="heroSub" data-ar="أفضل شاليهات قرية غزالة الوادي بأسعار مميزة وتجربة حجز سهلة وسريعة" data-en="Premium chalets in Ghazala Valley with exclusive prices and a seamless booking experience">أفضل شاليهات قرية غزالة الوادي بأسعار مميزة وتجربة حجز سهلة وسريعة</span>
+      </p>
+
+      <!-- CTA Buttons -->
+      <div class="hero-content flex flex-wrap gap-4 justify-center mb-10" style="animation-delay:0.5s">
+        <button class="btn-primary text-base md:text-lg px-8 py-4 flex items-center gap-2" onclick="scrollToSection('chalets')">
+          <iconify-icon icon="mdi:calendar-check" width="20"></iconify-icon>
+          <span id="ctaBook" data-ar="احجز الآن" data-en="Book Now">احجز الآن</span>
+        </button>
+        <button class="btn-outline text-base md:text-lg px-8 py-4 flex items-center gap-2" onclick="scrollToSection('chalets')">
+          <iconify-icon icon="mdi:eye-outline" width="20"></iconify-icon>
+          <span id="ctaExplore" data-ar="استكشف الشاليهات" data-en="Explore Chalets">استكشف الشاليهات</span>
+        </button>
+      </div>
+
+      <!-- Trust Badges -->
+      <div class="hero-content flex flex-wrap gap-3 justify-center" style="animation-delay:0.65s">
+        <div class="trust-badge">
+          <iconify-icon icon="mdi:shield-check" class="text-sky-300" width="18"></iconify-icon>
+          <span id="trust1" data-ar="شاليهات موثقة" data-en="Verified Listings">شاليهات موثقة</span>
+        </div>
+        <div class="trust-badge">
+          <iconify-icon icon="mdi:lock" class="text-sky-300" width="18"></iconify-icon>
+          <span id="trust2" data-ar="حجز آمن" data-en="Secure Booking">حجز آمن</span>
+        </div>
+        <div class="trust-badge">
+          <iconify-icon icon="mdi:whatsapp" class="text-green-300" width="18"></iconify-icon>
+          <span id="trust3" data-ar="دعم واتساب" data-en="WhatsApp Support">دعم واتساب</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 flex flex-col items-center gap-2 text-white opacity-60 animate-bounce">
+      <span class="text-xs font-medium" id="scrollDown" data-ar="اكتشف المزيد" data-en="Discover More">اكتشف المزيد</span>
+      <iconify-icon icon="mdi:chevron-down" width="24"></iconify-icon>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ STATS BAR ═══════════════════════════════════ -->
+  <section class="relative z-10 py-8 sky-section border-b border-sky-100 dark:border-gray-800">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+        <div class="reveal">
+          <div class="text-3xl font-black gradient-text mb-1">+50</div>
+          <div class="text-sm font-semibold text-gray-500 dark:text-gray-400" data-ar="شاليه متاح" data-en="Available Chalets" id="s1">شاليه متاح</div>
+        </div>
+        <div class="reveal" style="transition-delay:0.1s">
+          <div class="text-3xl font-black gradient-text mb-1">+200</div>
+          <div class="text-sm font-semibold text-gray-500 dark:text-gray-400" data-ar="حجز ناجح" data-en="Successful Bookings" id="s2">حجز ناجح</div>
+        </div>
+        <div class="reveal" style="transition-delay:0.2s">
+          <div class="text-3xl font-black gradient-text mb-1">4.9★</div>
+          <div class="text-sm font-semibold text-gray-500 dark:text-gray-400" data-ar="تقييم العملاء" data-en="Customer Rating" id="s3">تقييم العملاء</div>
+        </div>
+        <div class="reveal" style="transition-delay:0.3s">
+          <div class="text-3xl font-black gradient-text mb-1">24/7</div>
+          <div class="text-sm font-semibold text-gray-500 dark:text-gray-400" data-ar="دعم فوري" data-en="Instant Support" id="s4">دعم فوري</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ FEATURED CHALETS ═══════════════════════════════════ -->
+  <section id="chalets" class="py-24 bg-white dark:bg-gray-950 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16 reveal">
+        <span class="section-tag" id="chaletTag" data-ar="✦ شاليهاتنا المميزة" data-en="✦ Featured Chalets">✦ شاليهاتنا المميزة</span>
+        <h2 class="text-3xl md:text-4xl font-black dark:text-white mt-3 mb-4" id="chaletTitle" data-ar="استكشف أرقى الشاليهات" data-en="Explore Premium Chalets">استكشف أرقى الشاليهات</h2>
+        <div class="sep"></div>
+        <p class="text-gray-500 dark:text-gray-400 max-w-xl mx-auto" id="chaletSub" data-ar="مجموعة مختارة من أفضل شاليهات قرية غزالة الوادي بإطلالات بحرية خلابة" data-en="A curated selection of the finest chalets in Ghazala Valley with stunning sea views">مجموعة مختارة من أفضل شاليهات قرية غزالة الوادي بإطلالات بحرية خلابة</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- Chalet Card 1 -->
+        <div class="chalet-card reveal" style="transition-delay:0.1s">
+          <div class="img-wrapper">
+            <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?q=80&w=800" alt="شاليه نخيل" loading="lazy"/>
+            <div class="absolute top-3 right-3 flex gap-2">
+              <span class="badge-featured" id="c1b1" data-ar="مميز" data-en="Featured">مميز</span>
+              <span class="badge-sea" id="c1b2" data-ar="إطلالة بحرية" data-en="Sea View">إطلالة بحرية</span>
+            </div>
+            <div class="absolute top-3 left-3">
+              <button class="heart-btn" onclick="toggleHeart(this)">
+                <iconify-icon icon="mdi:heart-outline" width="18" style="color:#666"></iconify-icon>
+              </button>
+            </div>
+          </div>
+          <div class="p-5">
+            <div class="flex items-start justify-between mb-2">
+              <h3 class="font-black text-gray-800 dark:text-white text-lg" data-ar="شاليه النخيل الفاخر" data-en="Palm Luxury Chalet" id="c1n">شاليه النخيل الفاخر</h3>
+              <div class="stars text-sm">★★★★★</div>
+            </div>
+            <div class="flex items-center gap-1 text-gray-400 text-sm mb-3">
+              <iconify-icon icon="mdi:map-marker" width="14"></iconify-icon>
+              <span id="c1loc" data-ar="غزالة الوادي، الكيلو 142" data-en="Ghazala Valley, Kilo 142">غزالة الوادي، الكيلو 142</span>
+            </div>
+            <div class="flex gap-4 text-sm text-gray-500 dark:text-gray-400 mb-4">
+              <span class="flex items-center gap-1">
+                <iconify-icon icon="mdi:bed-outline" width="16"></iconify-icon>
+                <span id="c1r" data-ar="3 غرف" data-en="3 Rooms">3 غرف</span>
+              </span>
+              <span class="flex items-center gap-1">
+                <iconify-icon icon="mdi:account-group-outline" width="16"></iconify-icon>
+                <span id="c1p" data-ar="8 أشخاص" data-en="8 Persons">8 أشخاص</span>
+              </span>
+              <span class="flex items-center gap-1">
+                <iconify-icon icon="mdi:pool" width="16"></iconify-icon>
+                <span id="c1sw" data-ar="مسبح" data-en="Pool">مسبح</span>
+              </span>
+            </div>
+            <div class="flex items-center justify-between">
+              <div>
+                <span class="text-2xl font-black" style="color:#0288D1">3,500</span>
+                <span class="text-sm text-gray-400" id="c1pr" data-ar=" ج / ليلة" data-en=" EGP / night"> ج / ليلة</span>
+              </div>
+              <button class="btn-outline-sky text-sm px-5 py-2" id="c1btn" data-ar="عرض التفاصيل" data-en="View Details">عرض التفاصيل</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chalet Card 2 -->
+        <div class="chalet-card reveal" style="transition-delay:0.2s">
+          <div class="img-wrapper">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?q=80&w=800" alt="شاليه البحر" loading="lazy"/>
+            <div class="absolute top-3 right-3 flex gap-2">
+              <span class="badge-sea" id="c2b1" data-ar="إطلالة بحرية" data-en="Sea View">إطلالة بحرية</span>
+            </div>
+            <div class="absolute top-3 left-3">
+              <button class="heart-btn" onclick="toggleHeart(this)">
+                <iconify-icon icon="mdi:heart-outline" width="18" style="color:#666"></iconify-icon>
+              </button>
+            </div>
+          </div>
+          <div class="p-5">
+            <div class="flex items-start justify-between mb-2">
+              <h3 class="font-black text-gray-800 dark:text-white text-lg" id="c2n" data-ar="فيلا سكاي الساحل" data-en="Sky Coast Villa">فيلا سكاي الساحل</h3>
+              <div class="stars text-sm">★★★★★</div>
+            </div>
+            <div class="flex items-center gap-1 text-gray-400 text-sm mb-3">
+              <iconify-icon icon="mdi:map-marker" width="14"></iconify-icon>
+              <span id="c2loc" data-ar="غزالة الوادي، المرحلة 2" data-en="Ghazala Valley, Phase 2">غزالة الوادي، المرحلة 2</span>
+            </div>
+            <div class="flex gap-4 text-sm text-gray-500 dark:text-gray-400 mb-4">
+              <span class="flex items-center gap-1">
+                <iconify-icon icon="mdi:bed-outline" width="16"></iconify-icon>
+                <span id="c2r" data-ar="4 غرف" data-en="4 Rooms">4 غرف</span>
+              </span>
+              <span class="flex items-center gap-1">
+                <iconify-icon icon="mdi:account-group-outline" width="16"></iconify-icon>
+                <span id="c2p" data-ar="10 أشخاص" data-en="10 Persons">10 أشخاص</span>
+              </span>
+              <span class="flex items-center gap-1">
+                <iconify-icon icon="mdi:waves" width="16"></iconify-icon>
+                <span id="c2sw" data-ar="شاطئ خاص" data-en="Private Beach">شاطئ خاص</span>
+              </span>
+            </div>
+            <div class="flex items-center justify-between">
+              <div>
+                <span class="text-2xl font-black" style="color:#0288D1">5,200</span>
+                <span class="text-sm text-gray-400" id="c2pr" data-ar=" ج / ليلة" data-en=" EGP / night"> ج / ليلة</span>
+              </div>
+              <button class="btn-outline-sky text-sm px-5 py-2" id="c2btn" data-ar="عرض التفاصيل" data-en="View Details">عرض التفاصيل</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chalet Card 3 -->
+        <div class="chalet-card reveal" style="transition-delay:0.3s">
+          <div class="img-wrapper">
+            <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?q=80&w=800" alt="شاليه دريم" loading="lazy"/>
+            <div class="absolute top-3 right-3 flex gap-2">
+              <span class="badge-featured" id="c3b1" data-ar="الأكثر حجزاً" data-en="Most Booked">الأكثر حجزاً</span>
+            </div>
+            <div class="absolute top-3 left-3">
+              <button class="heart-btn" onclick="toggleHeart(this)">
+                <iconify-icon icon="mdi:heart-outline" width="18" style="color:#666"></iconify-icon>
+              </button>
+            </div>
+          </div>
+          <div class="p-5">
+            <div class="flex items-start justify-between mb-2">
+              <h3 class="font-black text-gray-800 dark:text-white text-lg" id="c3n" data-ar="شاليه درييم هاوس" data-en="Dream House Chalet">شاليه درييم هاوس</h3>
+              <div class="stars text-sm">★★★★☆</div>
+            </div>
+            <div class="flex items-center gap-1 text-gray-400 text-sm mb-3">
+              <iconify-icon icon="mdi:map-marker" width="14"></iconify-icon>
+              <span id="c3loc" data-ar="غزالة الوادي، الكيلو 142" data-en="Ghazala Valley, Kilo 142">غزالة الوادي، الكيلو 142</span>
+            </div>
+            <div class="flex gap-4 text-sm text-gray-500 dark:text-gray-400 mb-4">
+              <span class="flex items-center gap-1">
+                <iconify-icon icon="mdi:bed-outline" width="16"></iconify-icon>
+                <span id="c3r" data-ar="2 غرف" data-en="2 Rooms">2 غرف</span>
+              </span>
+              <span class="flex items-center gap-1">
+                <iconify-icon icon="mdi:account-group-outline" width="16"></iconify-icon>
+                <span id="c3p" data-ar="6 أشخاص" data-en="6 Persons">6 أشخاص</span>
+              </span>
+              <span class="flex items-center gap-1">
+                <iconify-icon icon="mdi:wifi" width="16"></iconify-icon>
+                <span>WiFi</span>
+              </span>
+            </div>
+            <div class="flex items-center justify-between">
+              <div>
+                <span class="text-2xl font-black" style="color:#0288D1">2,800</span>
+                <span class="text-sm text-gray-400" id="c3pr" data-ar=" ج / ليلة" data-en=" EGP / night"> ج / ليلة</span>
+              </div>
+              <button class="btn-outline-sky text-sm px-5 py-2" id="c3btn" data-ar="عرض التفاصيل" data-en="View Details">عرض التفاصيل</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- View all -->
+      <div class="text-center mt-12 reveal">
+        <button class="btn-primary px-10 py-4 text-base" id="viewAllBtn" data-ar="عرض جميع الشاليهات ←" data-en="View All Chalets →">عرض جميع الشاليهات ←</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ WHY MOODSTAY ═══════════════════════════════════ -->
+  <section id="features" class="py-24 sky-section relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16 reveal">
+        <span class="section-tag" id="featTag" data-ar="✦ مميزاتنا" data-en="✦ Our Features">✦ مميزاتنا</span>
+        <h2 class="text-3xl md:text-4xl font-black dark:text-white mt-3 mb-4" id="featTitle" data-ar="لماذا Moodstay؟" data-en="Why Moodstay?">لماذا Moodstay؟</h2>
+        <div class="sep"></div>
+        <p class="text-gray-500 dark:text-gray-400 max-w-xl mx-auto" id="featSub" data-ar="نقدم لك أفضل تجربة حجز في الساحل الشمالي مع ضمان الجودة والأمان" data-en="We deliver the best booking experience on the North Coast with guaranteed quality and safety">نقدم لك أفضل تجربة حجز في الساحل الشمالي مع ضمان الجودة والأمان</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <div class="glass-card rounded-3xl p-8 text-center reveal" style="transition-delay:0.1s">
+          <div class="feature-icon">
+            <iconify-icon icon="mdi:lightning-bolt" style="color:#0288D1" width="32"></iconify-icon>
+          </div>
+          <h3 class="font-black text-gray-800 dark:text-white text-xl mb-3" id="f1t" data-ar="حجز سريع" data-en="Fast Booking">حجز سريع</h3>
+          <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed" id="f1d" data-ar="أكمل حجزك في دقائق معدودة عبر واتساب أو الموقع مباشرة" data-en="Complete your booking in minutes via WhatsApp or our platform directly">أكمل حجزك في دقائق معدودة عبر واتساب أو الموقع مباشرة</p>
+        </div>
+
+        <div class="glass-card rounded-3xl p-8 text-center reveal" style="transition-delay:0.2s">
+          <div class="feature-icon">
+            <iconify-icon icon="mdi:shield-check" style="color:#0288D1" width="32"></iconify-icon>
+          </div>
+          <h3 class="font-black text-gray-800 dark:text-white text-xl mb-3" id="f2t" data-ar="شاليهات موثقة" data-en="Verified Chalets">شاليهات موثقة</h3>
+          <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed" id="f2d" data-ar="كل شاليه تم التحقق منه ومراجعته للتأكد من جودته ومطابقته للصور" data-en="Every chalet is verified and reviewed to ensure quality matches photos">كل شاليه تم التحقق منه ومراجعته للتأكد من جودته ومطابقته للصور</p>
+        </div>
+
+        <div class="glass-card rounded-3xl p-8 text-center reveal" style="transition-delay:0.3s">
+          <div class="feature-icon">
+            <iconify-icon icon="mdi:whatsapp" style="color:#25D366" width="32"></iconify-icon>
+          </div>
+          <h3 class="font-black text-gray-800 dark:text-white text-xl mb-3" id="f3t" data-ar="دعم واتساب مباشر" data-en="Direct WhatsApp Support">دعم واتساب مباشر</h3>
+          <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed" id="f3d" data-ar="فريق متخصص متاح 24/7 للإجابة على جميع استفساراتك فوراً" data-en="Specialized team available 24/7 to answer all your inquiries instantly">فريق متخصص متاح 24/7 للإجابة على جميع استفساراتك فوراً</p>
+        </div>
+
+        <div class="glass-card rounded-3xl p-8 text-center reveal" style="transition-delay:0.4s">
+          <div class="feature-icon">
+            <iconify-icon icon="mdi:tag-heart" style="color:#0288D1" width="32"></iconify-icon>
+          </div>
+          <h3 class="font-black text-gray-800 dark:text-white text-xl mb-3" id="f4t" data-ar="أفضل الأسعار" data-en="Best Prices">أفضل الأسعار</h3>
+          <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed" id="f4d" data-ar="نضمن أفضل الأسعار في السوق مع خصومات حصرية للحجوزات المبكرة" data-en="We guarantee the best market prices with exclusive discounts for early bookings">نضمن أفضل الأسعار في السوق مع خصومات حصرية للحجوزات المبكرة</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ SMART PRICING ═══════════════════════════════════ -->
+  <section id="pricing" class="py-24 bg-white dark:bg-gray-950 overflow-hidden">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-16 reveal">
+        <span class="section-tag" id="priceTag" data-ar="✦ الأسعار الذكية" data-en="✦ Smart Pricing">✦ الأسعار الذكية</span>
+        <h2 class="text-3xl md:text-4xl font-black dark:text-white mt-3 mb-4" id="priceTitle" data-ar="تسعير مرن وشفاف" data-en="Flexible & Transparent Pricing">تسعير مرن وشفاف</h2>
+        <div class="sep"></div>
+        <p class="text-gray-500 dark:text-gray-400 max-w-xl mx-auto" id="priceSub" data-ar="نظام تسعير ذكي يناسب جميع احتياجاتك وميزانيتك" data-en="Smart pricing system that fits all your needs and budget">نظام تسعير ذكي يناسب جميع احتياجاتك وميزانيتك</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+        <!-- Weekend -->
+        <div class="pricing-card reveal glass-card border-2 border-transparent" style="transition-delay:0.1s">
+          <div class="w-16 h-16 rounded-2xl mb-6 mx-auto flex items-center justify-center" style="background:linear-gradient(135deg,#E1F5FE,#B3E5FC)">
+            <iconify-icon icon="mdi:calendar-weekend" style="color:#0288D1" width="30"></iconify-icon>
+          </div>
+          <h3 class="font-black text-xl text-gray-800 dark:text-white mb-3" id="p1t" data-ar="أسعار نهاية الأسبوع" data-en="Weekend Pricing">أسعار نهاية الأسبوع</h3>
+          <div class="text-4xl font-black mb-3" style="background:linear-gradient(135deg,#4FC3F7,#0288D1);-webkit-background-clip:text;-webkit-text-fill-color:transparent">
+            <span id="p1v" data-ar="+15%" data-en="+15%">+15%</span>
+          </div>
+          <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed" id="p1d" data-ar="تطبق زيادة طفيفة على الجمعة والسبت لارتفاع الطلب في هذه الأيام" data-en="A small premium applies on Fridays & Saturdays due to high demand">تطبق زيادة طفيفة على الجمعة والسبت لارتفاع الطلب في هذه الأيام</p>
+        </div>
+
+        <!-- Seasonal - Featured -->
+        <div class="pricing-card reveal relative overflow-hidden" style="background:linear-gradient(135deg,#0288D1,#01579B);transition-delay:0.2s;border-radius:20px">
+          <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-4 right-4 w-24 h-24 rounded-full bg-white"></div>
+            <div class="absolute bottom-4 left-4 w-16 h-16 rounded-full bg-white"></div>
+          </div>
+          <div class="relative">
+            <div class="absolute -top-1 left-1/2 transform -translate-x-1/2 z-10">
+              <span class="bg-yellow-400 text-yellow-900 text-xs font-black px-4 py-1 rounded-full" id="bestVal" data-ar="الأفضل قيمة" data-en="Best Value">الأفضل قيمة</span>
+            </div>
+            <div class="pt-8">
+              <div class="w-16 h-16 rounded-2xl mb-6 mx-auto flex items-center justify-center bg-white bg-opacity-20">
+                <iconify-icon icon="mdi:sun-thermometer" style="color:white" width="30"></iconify-icon>
+              </div>
+              <h3 class="font-black text-xl text-white mb-3" id="p2t" data-ar="الأسعار الموسمية" data-en="Seasonal Pricing">الأسعار الموسمية</h3>
+              <div class="text-4xl font-black text-white mb-3">
+                <span id="p2v" data-ar="يونيو–أغسطس" data-en="June–August">يونيو–أغسطس</span>
+              </div>
+              <p class="text-blue-200 text-sm leading-relaxed" id="p2d" data-ar="أسعار الموسم الرئيسي تعكس أوقات الذروة في الساحل الشمالي للحجز المبكر" data-en="Peak season prices reflect North Coast's prime time — early booking recommended">أسعار الموسم الرئيسي تعكس أوقات الذروة في الساحل الشمالي للحجز المبكر</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Long Stay -->
+        <div class="pricing-card reveal glass-card border-2 border-transparent" style="transition-delay:0.3s">
+          <div class="w-16 h-16 rounded-2xl mb-6 mx-auto flex items-center justify-center" style="background:linear-gradient(135deg,#F9F3EC,#E8D8C3)">
+            <iconify-icon icon="mdi:sale" style="color:#C4A882" width="30"></iconify-icon>
+          </div>
+          <h3 class="font-black text-xl text-gray-800 dark:text-white mb-3" id="p3t" data-ar="خصم الإقامة الطويلة" data-en="Long Stay Discount">خصم الإقامة الطويلة</h3>
+          <div class="text-4xl font-black mb-3 gradient-text-gold">
+            <span id="p3v" data-ar="وفر 5%" data-en="Save 5%">وفر 5%</span>
+          </div>
+          <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed" id="p3d" data-ar="احصل على خصم حتى 5% عند الحجز لمدة 7 ليالٍ أو أكثر — كلما طالت أكثر وفرت" data-en="Get up to 5% off when booking 7+ nights — the longer you stay the more you save">احصل على خصم حتى 5% عند الحجز لمدة 7 ليالٍ أو أكثر — كلما طالت أكثر وفرت</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ HOW IT WORKS ═══════════════════════════════════ -->
+  <section id="how" class="py-24 sand-section relative overflow-hidden">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="text-center mb-16 reveal">
+        <span class="section-tag" id="howTag" data-ar="✦ كيف يعمل" data-en="✦ How It Works">✦ كيف يعمل</span>
+        <h2 class="text-3xl md:text-4xl font-black dark:text-white mt-3 mb-4" id="howTitle" data-ar="احجز في 3 خطوات بسيطة" data-en="Book in 3 Simple Steps">احجز في 3 خطوات بسيطة</h2>
+        <div class="sep"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+
+        <!-- Connector line (desktop) -->
+        <div class="hidden md:block absolute top-8 left-0 right-0 h-0.5 mx-16" style="background:linear-gradient(to left,#4FC3F7,#0288D1);opacity:0.3;top:2.5rem;z-index:0"></div>
+
+        <div class="text-center relative z-10 reveal" style="transition-delay:0.1s">
+          <div class="step-num">1</div>
+          <div class="glass-card rounded-3xl p-6">
+            <iconify-icon icon="mdi:magnify" style="color:#0288D1" width="36" class="mb-3"></iconify-icon>
+            <h3 class="font-black text-xl text-gray-800 dark:text-white mb-2" id="h1t" data-ar="اختر الشاليه" data-en="Choose Your Chalet">اختر الشاليه</h3>
+            <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed" id="h1d" data-ar="تصفح مجموعتنا الواسعة وحدد الشاليه المثالي لرحلتك" data-en="Browse our wide collection and find the perfect chalet for your trip">تصفح مجموعتنا الواسعة وحدد الشاليه المثالي لرحلتك</p>
+          </div>
+        </div>
+
+        <div class="text-center relative z-10 reveal" style="transition-delay:0.2s">
+          <div class="step-num">2</div>
+          <div class="glass-card rounded-3xl p-6">
+            <iconify-icon icon="mdi:calendar-range" style="color:#0288D1" width="36" class="mb-3"></iconify-icon>
+            <h3 class="font-black text-xl text-gray-800 dark:text-white mb-2" id="h2t" data-ar="حدد التاريخ" data-en="Set Your Dates">حدد التاريخ</h3>
+            <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed" id="h2d" data-ar="اختر تواريخ الوصول والمغادرة وأدخل بيانات ضيوفك" data-en="Select your check-in and check-out dates and enter guest details">اختر تواريخ الوصول والمغادرة وأدخل بيانات ضيوفك</p>
+          </div>
+        </div>
+
+        <div class="text-center relative z-10 reveal" style="transition-delay:0.3s">
+          <div class="step-num">3</div>
+          <div class="glass-card rounded-3xl p-6">
+            <iconify-icon icon="mdi:check-circle" style="color:#0288D1" width="36" class="mb-3"></iconify-icon>
+            <h3 class="font-black text-xl text-gray-800 dark:text-white mb-2" id="h3t" data-ar="أكد الحجز" data-en="Confirm Booking">أكد الحجز</h3>
+            <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed" id="h3d" data-ar="أرسل طلبك عبر واتساب أو الموقع وسيصلك التأكيد خلال دقائق" data-en="Send your request via WhatsApp or website and receive confirmation in minutes">أرسل طلبك عبر واتساب أو الموقع وسيصلك التأكيد خلال دقائق</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ TESTIMONIALS ═══════════════════════════════════ -->
+  <section id="testimonials" class="py-24 bg-white dark:bg-gray-950 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16 reveal">
+        <span class="section-tag" id="testTag" data-ar="✦ آراء العملاء" data-en="✦ Customer Reviews">✦ آراء العملاء</span>
+        <h2 class="text-3xl md:text-4xl font-black dark:text-white mt-3 mb-4" id="testTitle" data-ar="ماذا يقول عملاؤنا؟" data-en="What Do Our Clients Say?">ماذا يقول عملاؤنا؟</h2>
+        <div class="sep"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+        <div class="testimonial-card reveal" style="transition-delay:0.1s">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-12 h-12 rounded-full flex items-center justify-center font-black text-white text-lg" style="background:linear-gradient(135deg,#4FC3F7,#0288D1)">م</div>
+            <div>
+              <div class="font-black text-gray-800 dark:text-white" id="t1n" data-ar="محمد العيسى" data-en="Mohamed Al-Essa">محمد العيسى</div>
+              <div class="text-xs text-gray-400" id="t1loc" data-ar="القاهرة" data-en="Cairo">القاهرة</div>
+            </div>
+            <div class="stars mr-auto text-sm">★★★★★</div>
+          </div>
+          <p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed" id="t1d" data-ar='"تجربة رائعة جداً! الشاليه كان أفضل مما هو في الصور. الفريق كان سريع الاستجابة والحجز سهل جداً. بالتأكيد سأحجز مجدداً"' data-en='"Amazing experience! The chalet was even better than the photos. The team was very responsive and booking was super easy. Definitely booking again"'>"تجربة رائعة جداً! الشاليه كان أفضل مما هو في الصور. الفريق كان سريع الاستجابة والحجز سهل جداً. بالتأكيد سأحجز مجدداً"</p>
+        </div>
+
+        <div class="testimonial-card reveal" style="transition-delay:0.2s">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-12 h-12 rounded-full flex items-center justify-center font-black text-white text-lg" style="background:linear-gradient(135deg,#E8D8C3,#C4A882)">ن</div>
+            <div>
+              <div class="font-black text-gray-800 dark:text-white" id="t2n" data-ar="نوران أحمد" data-en="Nouran Ahmed">نوران أحمد</div>
+              <div class="text-xs text-gray-400" id="t2loc" data-ar="الإسكندرية" data-en="Alexandria">الإسكندرية</div>
+            </div>
+            <div class="stars mr-auto text-sm">★★★★★</div>
+          </div>
+          <p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed" id="t2d" data-ar='"Moodstay غيرت تجربتنا في الساحل كلياً. الإطلالة البحرية من الشاليه كانت خيالية والخدمة من البداية للنهاية ممتازة"' data-en='"Moodstay completely changed our North Coast experience. The sea view from the chalet was breathtaking and the service from start to finish was excellent"'>"Moodstay غيرت تجربتنا في الساحل كلياً. الإطلالة البحرية من الشاليه كانت خيالية والخدمة من البداية للنهاية ممتازة"</p>
+        </div>
+
+        <div class="testimonial-card reveal" style="transition-delay:0.3s">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-12 h-12 rounded-full flex items-center justify-center font-black text-white text-lg" style="background:linear-gradient(135deg,#4FC3F7,#25D366)">ك</div>
+            <div>
+              <div class="font-black text-gray-800 dark:text-white" id="t3n" data-ar="كريم سليمان" data-en="Karim Suleiman">كريم سليمان</div>
+              <div class="text-xs text-gray-400" id="t3loc" data-ar="الجيزة" data-en="Giza">الجيزة</div>
+            </div>
+            <div class="stars mr-auto text-sm">★★★★★</div>
+          </div>
+          <p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed" id="t3d" data-ar='"أفضل منصة حجز شاليهات جربتها. الأسعار منافسة جداً والشاليهات فعلاً بتطابق الوصف. الدعم على واتساب فوري وممتاز"' data-en='"Best chalet booking platform I've tried. Prices are very competitive and chalets truly match the description. WhatsApp support is instant and excellent"'>"أفضل منصة حجز شاليهات جربتها. الأسعار منافسة جداً والشاليهات فعلاً بتطابق الوصف. الدعم على واتساب فوري وممتاز"</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ LOCATION ═══════════════════════════════════ -->
+  <section id="location" class="py-24 sky-section overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-12 reveal">
+        <span class="section-tag" id="locTag" data-ar="✦ موقعنا" data-en="✦ Our Location">✦ موقعنا</span>
+        <h2 class="text-3xl md:text-4xl font-black dark:text-white mt-3 mb-4" id="locTitle" data-ar="قرية غزالة الوادي" data-en="Ghazala Valley Village">قرية غزالة الوادي</h2>
+        <div class="sep"></div>
+        <p class="text-gray-500 dark:text-gray-400 max-w-xl mx-auto" id="locSub" data-ar="الكيلو 142 على طريق الإسكندرية مطروح — الساحل الشمالي، مصر" data-en="Kilo 142 on Alexandria-Matrouh Road — North Coast, Egypt">الكيلو 142 على طريق الإسكندرية مطروح — الساحل الشمالي، مصر</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+
+        <!-- Location Info -->
+        <div class="lg:col-span-1 reveal-right">
+          <div class="glass-card rounded-3xl p-8 space-y-5">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0" style="background:linear-gradient(135deg,#4FC3F7,#0288D1)">
+                <iconify-icon icon="mdi:map-marker" style="color:white" width="20"></iconify-icon>
+              </div>
+              <div>
+                <div class="font-black text-gray-800 dark:text-white mb-1" id="locA1" data-ar="العنوان" data-en="Address">العنوان</div>
+                <div class="text-gray-500 dark:text-gray-400 text-sm" id="locA2" data-ar="قرية غزالة الوادي، الكيلو 142، الساحل الشمالي" data-en="Ghazala Valley Village, Kilo 142, North Coast">قرية غزالة الوادي، الكيلو 142، الساحل الشمالي</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0" style="background:linear-gradient(135deg,#4FC3F7,#0288D1)">
+                <iconify-icon icon="mdi:clock-outline" style="color:white" width="20"></iconify-icon>
+              </div>
+              <div>
+                <div class="font-black text-gray-800 dark:text-white mb-1" id="locH1" data-ar="وقت الوصول" data-en="Access Time">وقت الوصول</div>
+                <div class="text-gray-500 dark:text-gray-400 text-sm" id="locH2" data-ar="متاح على مدار اليوم طوال الموسم الصيفي" data-en="Available around the clock throughout the summer season">متاح على مدار اليوم طوال الموسم الصيفي</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0" style="background:linear-gradient(135deg,#25D366,#128C7E)">
+                <iconify-icon icon="mdi:whatsapp" style="color:white" width="20"></iconify-icon>
+              </div>
+              <div>
+                <div class="font-black text-gray-800 dark:text-white mb-1" id="locW1" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</div>
+                <a href="https://wa.me/201201543050" target="_blank" class="text-green-500 text-sm font-semibold block">01201543050</a>
+                <a href="https://wa.me/201060742957" target="_blank" class="text-green-500 text-sm font-semibold block">01060742957</a>
+              </div>
+            </div>
+            <a href="https://maps.google.com/?q=قرية+غزالة+الوادي+الكيلو+142+الساحل+الشمالي" target="_blank" class="btn-primary w-full text-center block text-sm py-3" id="openMapBtn" data-ar="فتح في خرائط جوجل" data-en="Open in Google Maps">فتح في خرائط جوجل</a>
+          </div>
+        </div>
+
+        <!-- Map -->
+        <div class="lg:col-span-2 reveal-left">
+          <div class="rounded-3xl overflow-hidden shadow-2xl" style="height:400px">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3420.1!2d28.84!3d30.95!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzDCsDU3JzAwLjAiTiAyOMKwNTAnMjQuMCJF!5e0!3m2!1sar!2seg!4v1"
+              width="100%" height="100%"
+              style="border:0" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ QR & SHARE ═══════════════════════════════════ -->
+  <section id="share" class="py-24 bg-white dark:bg-gray-950 overflow-hidden">
+    <div class="max-w-4xl mx-auto px-6">
+      <div class="glass-card rounded-3xl p-10 reveal">
+        <div class="text-center mb-10">
+          <span class="section-tag" id="qrTag" data-ar="✦ شارك Moodstay" data-en="✦ Share Moodstay">✦ شارك Moodstay</span>
+          <h2 class="text-3xl font-black dark:text-white mt-3 mb-4" id="qrTitle" data-ar="شارك الموقع مع أصدقائك" data-en="Share the Website with Friends">شارك الموقع مع أصدقائك</h2>
+          <div class="sep"></div>
+          <p class="text-gray-500 dark:text-gray-400" id="qrSub" data-ar="امسح الكود للوصول السريع إلى Moodstay" data-en="Scan the code for quick access to Moodstay">امسح الكود للوصول السريع إلى Moodstay</p>
+        </div>
+
+        <div class="flex flex-col md:flex-row items-center justify-center gap-10">
+
+          <!-- QR Code -->
+          <div class="flex flex-col items-center gap-4">
+            <div class="p-4 rounded-2xl" style="background:white;box-shadow:0 8px 30px rgba(79,195,247,0.2)">
+              <div id="qrcode"></div>
+            </div>
+            <p class="text-sm text-gray-400 font-medium">moodstay.com</p>
+          </div>
+
+          <!-- Share Options -->
+          <div class="flex flex-col gap-4 w-full max-w-xs">
+            <div class="flex items-center gap-3 rounded-xl border border-gray-200 dark:border-gray-700 p-3">
+              <input id="siteUrl" type="text" value="https://moodstay.com" readonly
+                class="flex-1 bg-transparent text-gray-600 dark:text-gray-300 text-sm outline-none font-medium" />
+              <button onclick="copyLink()" class="btn-primary text-sm px-4 py-2" id="copyBtn" data-ar="نسخ" data-en="Copy">نسخ</button>
+            </div>
+
+            <a href="https://wa.me/?text=اكتشف Moodstay لحجز شاليهات قرية غزالة الوادي - https://moodstay.com" target="_blank"
+              class="flex items-center justify-center gap-3 rounded-xl p-3 text-white font-bold text-sm transition-all hover:opacity-90"
+              style="background:linear-gradient(135deg,#25D366,#128C7E)">
+              <iconify-icon icon="mdi:whatsapp" width="22"></iconify-icon>
+              <span id="shareWa" data-ar="مشاركة عبر واتساب" data-en="Share on WhatsApp">مشاركة عبر واتساب</span>
+            </a>
+
+            <a href="https://www.facebook.com/sharer/sharer.php?u=https://moodstay.com" target="_blank"
+              class="flex items-center justify-center gap-3 rounded-xl p-3 text-white font-bold text-sm transition-all hover:opacity-90"
+              style="background:linear-gradient(135deg,#1877F2,#0D5DBF)">
+              <iconify-icon icon="mdi:facebook" width="22"></iconify-icon>
+              <span id="shareFb" data-ar="مشاركة على فيسبوك" data-en="Share on Facebook">مشاركة على فيسبوك</span>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ FINAL CTA ═══════════════════════════════════ -->
+  <section id="contact" class="py-28 relative overflow-hidden">
+    <div class="absolute inset-0">
+      <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=2070" alt="CTA background" class="w-full h-full object-cover" style="filter:brightness(0.6)" />
+      <div class="absolute inset-0" style="background:linear-gradient(135deg,rgba(2,136,209,0.85),rgba(13,71,161,0.75))"></div>
+    </div>
+
+    <div class="relative z-10 text-center max-w-3xl mx-auto px-6">
+      <div class="reveal">
+        <span class="inline-block bg-white bg-opacity-20 text-white border border-white border-opacity-30 text-sm font-bold px-5 py-2 rounded-full mb-6" id="ctaTagFinal" data-ar="✦ ابدأ رحلتك الآن" data-en="✦ Start Your Journey Now">✦ ابدأ رحلتك الآن</span>
+        <h2 class="text-4xl md:text-5xl font-black text-white mb-5 leading-tight" id="ctaFinalH" data-ar='جاهز لعطلتك<br/><span class="text-sky-300">القادمة؟</span>' data-en='Ready for Your<br/><span class="text-sky-300">Next Vacation?</span>'>جاهز لعطلتك<br/><span class="text-sky-300">القادمة؟</span></h2>
+        <p class="text-sky-200 text-lg mb-10 leading-relaxed" id="ctaFinalSub" data-ar="لا تفوت أفضل الشاليهات في الساحل الشمالي — احجز الآن وأكد حجزك في دقائق" data-en="Don't miss the best chalets on the North Coast — book now and confirm in minutes">لا تفوت أفضل الشاليهات في الساحل الشمالي — احجز الآن وأكد حجزك في دقائق</p>
+
+        <div class="flex flex-wrap gap-4 justify-center">
+          <button class="btn-primary text-lg px-10 py-4 flex items-center gap-2" onclick="scrollToSection('chalets')">
+            <iconify-icon icon="mdi:home-outline" width="22"></iconify-icon>
+            <span id="ctaFinalBtn1" data-ar="احجز الآن" data-en="Book Now">احجز الآن</span>
+          </button>
+          <a href="https://wa.me/201201543050" target="_blank"
+            class="flex items-center gap-2 text-lg px-10 py-4 rounded-full font-bold text-white transition-all hover:scale-105"
+            style="background:linear-gradient(135deg,#25D366,#128C7E);box-shadow:0 8px 25px rgba(37,211,102,0.4)">
+            <iconify-icon icon="mdi:whatsapp" width="22"></iconify-icon>
+            <span id="ctaFinalBtn2" data-ar="تواصل واتساب" data-en="WhatsApp Us">تواصل واتساب</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ FOOTER ═══════════════════════════════════ -->
+  <footer class="bg-gray-950 text-gray-300 py-16 px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+
+        <!-- Brand -->
+        <div class="md:col-span-2">
+          <div class="flex items-center gap-2 mb-4">
+            <div class="w-10 h-10 rounded-xl flex items-center justify-center" style="background:linear-gradient(135deg,#4FC3F7,#0288D1)">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M12 2C10 4 8 6 9 9H15C16 6 14 4 12 2Z" fill="white" opacity="0.9"/>
+                <path d="M12 9L11 19H13L12 9Z" fill="white"/>
+                <path d="M9 9C7 7 4 8 3 10C5 10 7 9 9 9Z" fill="white" opacity="0.8"/>
+                <path d="M15 9C17 7 20 8 21 10C19 10 17 9 15 9Z" fill="white" opacity="0.8"/>
+                <path d="M3 21C5 19 7 20 9 21C11 19 13 20 15 21C17 19 19 20 21 21" stroke="white" stroke-width="2" stroke-linecap="round" fill="none"/>
+              </svg>
+            </div>
+            <span class="text-2xl font-black text-white"><span class="font-display italic">Mood</span>stay</span>
+          </div>
+          <p class="text-gray-400 text-sm leading-relaxed max-w-sm" id="footerDesc" data-ar="منصة حجز شاليهات متميزة في قرية غزالة الوادي، الساحل الشمالي. نقدم أفضل تجربة حجز بأسعار مميزة وخدمة استثنائية." data-en="Premium chalet booking platform in Ghazala Valley Village, North Coast. Offering the best booking experience at competitive prices with exceptional service.">منصة حجز شاليهات متميزة في قرية غزالة الوادي، الساحل الشمالي. نقدم أفضل تجربة حجز بأسعار مميزة وخدمة استثنائية.</p>
+
+          <!-- Social -->
+          <div class="flex gap-3 mt-5">
+            <a href="#" class="w-9 h-9 rounded-full flex items-center justify-center transition-all hover:scale-110" style="background:rgba(79,195,247,0.15);border:1px solid rgba(79,195,247,0.2)">
+              <iconify-icon icon="mdi:facebook" style="color:#4FC3F7" width="18"></iconify-icon>
+            </a>
+            <a href="#" class="w-9 h-9 rounded-full flex items-center justify-center transition-all hover:scale-110" style="background:rgba(79,195,247,0.15);border:1px solid rgba(79,195,247,0.2)">
+              <iconify-icon icon="mdi:instagram" style="color:#4FC3F7" width="18"></iconify-icon>
+            </a>
+            <a href="#" class="w-9 h-9 rounded-full flex items-center justify-center transition-all hover:scale-110" style="background:rgba(79,195,247,0.15);border:1px solid rgba(79,195,247,0.2)">
+              <iconify-icon icon="mdi:tiktok" style="color:#4FC3F7" width="18"></iconify-icon>
+            </a>
+            <a href="https://wa.me/201201543050" target="_blank" class="w-9 h-9 rounded-full flex items-center justify-center transition-all hover:scale-110" style="background:rgba(37,211,102,0.15);border:1px solid rgba(37,211,102,0.2)">
+              <iconify-icon icon="mdi:whatsapp" style="color:#25D366" width="18"></iconify-icon>
+            </a>
+          </div>
+        </div>
+
+        <!-- Links -->
+        <div>
+          <h4 class="font-black text-white mb-4" id="footLinks" data-ar="روابط سريعة" data-en="Quick Links">روابط سريعة</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#chalets" class="text-gray-400 hover:text-sky-400 transition-colors" id="fl1" data-ar="الشاليهات" data-en="Chalets">الشاليهات</a></li>
+            <li><a href="#features" class="text-gray-400 hover:text-sky-400 transition-colors" id="fl2" data-ar="مميزاتنا" data-en="Our Features">مميزاتنا</a></li>
+            <li><a href="#pricing" class="text-gray-400 hover:text-sky-400 transition-colors" id="fl3" data-ar="الأسعار" data-en="Pricing">الأسعار</a></li>
+            <li><a href="#location" class="text-gray-400 hover:text-sky-400 transition-colors" id="fl4" data-ar="الموقع" data-en="Location">الموقع</a></li>
+            <li><a href="#contact" class="text-gray-400 hover:text-sky-400 transition-colors" id="fl5" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <h4 class="font-black text-white mb-4" id="footContact" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</h4>
+          <div class="space-y-3 text-sm">
+            <a href="https://wa.me/201201543050" target="_blank" class="flex items-center gap-2 text-gray-400 hover:text-green-400 transition-colors">
+              <iconify-icon icon="mdi:whatsapp" style="color:#25D366" width="16"></iconify-icon>
+              01201543050
+            </a>
+            <a href="https://wa.me/201060742957" target="_blank" class="flex items-center gap-2 text-gray-400 hover:text-green-400 transition-colors">
+              <iconify-icon icon="mdi:whatsapp" style="color:#25D366" width="16"></iconify-icon>
+              01060742957
+            </a>
+            <div class="flex items-center gap-2 text-gray-400">
+              <iconify-icon icon="mdi:map-marker" style="color:#4FC3F7" width="16"></iconify-icon>
+              <span id="footAddr" data-ar="غزالة الوادي، ك142 الساحل الشمالي" data-en="Ghazala Valley, Kilo 142 North Coast">غزالة الوادي، ك142 الساحل الشمالي</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-gray-500">
+        <span id="footerCopy" data-ar="© 2025 Moodstay. جميع الحقوق محفوظة." data-en="© 2025 Moodstay. All rights reserved.">© 2025 Moodstay. جميع الحقوق محفوظة.</span>
+        <div class="flex gap-5">
+          <a href="#" class="hover:text-sky-400 transition-colors" id="footPriv" data-ar="سياسة الخصوصية" data-en="Privacy Policy">سياسة الخصوصية</a>
+          <a href="#" class="hover:text-sky-400 transition-colors" id="footTerms" data-ar="الشروط والأحكام" data-en="Terms & Conditions">الشروط والأحكام</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float Button -->
+  <a href="https://wa.me/201201543050" target="_blank" class="whatsapp-float" title="Chat on WhatsApp">
+    <iconify-icon icon="mdi:whatsapp" style="color:white" width="30"></iconify-icon>
+  </a>
+
+  <!-- ═══════════════════════════════════ SCRIPTS ═══════════════════════════════════ -->
+  <script>
+    // ── Language System ──────────────────────────────────────────────────────────
+    let currentLang = 'ar';
+
+    function setLang(lang) {
+      currentLang = lang;
+      const isAr = lang === 'ar';
+      document.documentElement.lang = lang;
+      document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+      document.body.style.fontFamily = isAr ? "'Tajawal', sans-serif" : "'Inter', sans-serif";
+
+      document.getElementById('arBtn').classList.toggle('active', isAr);
+      document.getElementById('enBtn').classList.toggle('active', !isAr);
+
+      // Update all elements with data-ar / data-en
+      document.querySelectorAll('[data-ar]').forEach(el => {
+        const val = isAr ? el.getAttribute('data-ar') : el.getAttribute('data-en');
+        if (val !== null) {
+          if (el.tagName === 'INPUT') el.value = val;
+          else el.innerHTML = val;
+        }
+      });
+    }
+
+    // ── Dark Mode ────────────────────────────────────────────────────────────────
+    let isDark = false;
+    function toggleDark() {
+      isDark = !isDark;
+      document.documentElement.classList.toggle('dark', isDark);
+    }
+
+    // ── Mobile Menu ──────────────────────────────────────────────────────────────
+    let menuOpen = false;
+    function toggleMenu() {
+      menuOpen = !menuOpen;
+      const menu = document.getElementById('mobileMenu');
+      menu.classList.toggle('open', menuOpen);
+    }
+
+    // ── Scroll to Section ────────────────────────────────────────────────────────
+    function scrollToSection(id) {
+      const el = document.getElementById(id);
+      if (el) el.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // ── Navbar Scroll ────────────────────────────────────────────────────────────
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+      // Change nav link color after scroll
+      const links = navbar.querySelectorAll('.nav-link');
+      links.forEach(l => {
+        if (window.scrollY > 60) {
+          l.style.color = isDark ? '#E5E7EB' : '#1A1A2E';
+        } else {
+          l.style.color = 'white';
+        }
+      });
+      // Logo text
+      const logoText = navbar.querySelector('span.text-2xl');
+      if (logoText) {
+        logoText.style.color = (window.scrollY > 60 && !isDark) ? '#1A1A2E' : 'white';
+      }
+    });
+
+    // ── Scroll Reveal ────────────────────────────────────────────────────────────
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -50px 0px' });
+
+    document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => {
+      observer.observe(el);
+    });
+
+    // ── Heart Toggle ─────────────────────────────────────────────────────────────
+    function toggleHeart(btn) {
+      btn.classList.toggle('active');
+      const icon = btn.querySelector('iconify-icon');
+      if (btn.classList.contains('active')) {
+        icon.setAttribute('icon', 'mdi:heart');
+        icon.style.color = 'white';
+      } else {
+        icon.setAttribute('icon', 'mdi:heart-outline');
+        icon.style.color = '#666';
+        btn.style.background = 'white';
+      }
+    }
+
+    // ── Copy Link ────────────────────────────────────────────────────────────────
+    function copyLink() {
+      const url = document.getElementById('siteUrl').value;
+      navigator.clipboard.writeText(url).then(() => {
+        const btn = document.getElementById('copyBtn');
+        const orig = btn.textContent;
+        btn.textContent = currentLang === 'ar' ? '✓ تم النسخ' : '✓ Copied!';
+        btn.style.background = 'linear-gradient(135deg,#25D366,#128C7E)';
+        setTimeout(() => {
+          btn.textContent = orig;
+          btn.style.background = 'linear-gradient(135deg,#4FC3F7,#0288D1)';
+        }, 2000);
+      });
+    }
+
+    // ── QR Code ──────────────────────────────────────────────────────────────────
+    window.addEventListener('load', () => {
+      try {
+        new QRCode(document.getElementById('qrcode'), {
+          text: 'https://moodstay.com',
+          width: 140,
+          height: 140,
+          colorDark: '#0288D1',
+          colorLight: '#FFFFFF',
+          correctLevel: QRCode.CorrectLevel.H,
+        });
+      } catch(e) {
+        document.getElementById('qrcode').innerHTML = '<div style="width:140px;height:140px;background:linear-gradient(135deg,#E1F5FE,#B3E5FC);border-radius:12px;display:flex;align-items:center;justify-content:center;color:#0288D1;font-weight:700;font-size:12px;text-align:center;padding:10px">QR Code<br/>moodstay.com</div>';
+      }
+    });
+
+    // ── Animate numbers on scroll ─────────────────────────────────────────────
+    function animateCounter(el, target, suffix, duration = 1500) {
+      let start = 0;
+      const step = Math.ceil(target / (duration / 16));
+      const timer = setInterval(() => {
+        start = Math.min(start + step, target);
+        el.textContent = '+' + start + suffix;
+        if (start >= target) clearInterval(timer);
+      }, 16);
+    }
+
+    // ── Staggered card animations ─────────────────────────────────────────────
+    document.querySelectorAll('.chalet-card').forEach((card, i) => {
+      card.style.transitionDelay = `${i * 0.1}s`;
+    });
+
+    // ── Smooth anchor scroll ──────────────────────────────────────────────────
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const id = this.getAttribute('href').slice(1);
+        if (!id) return;
+        const el = document.getElementById(id);
+        if (el) {
+          e.preventDefault();
+          el.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
